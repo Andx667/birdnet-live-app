@@ -29,7 +29,7 @@ dependencies:
   # Audio
   record: ^7.1.2
   # Require the native Bluetooth startup callback guard against duplicate replies.
-  record_android: ^2.2.0
+  record_android: ^2.3.0
   fftea: ^1.2.0
   # Spoken detection announcements: audio session routing. Speech itself
   # goes through the app's own `com.birdnet/tts` platform channel.
